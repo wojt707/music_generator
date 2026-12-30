@@ -1,3 +1,9 @@
+> **MIDI Forge — BSc Thesis Project (Music Composition with AI)**
+> This project is split across three repositories:
+> - **Frontend (React / TypeScript / shadcn/ui):** [music_gen_front](https://github.com/wojt707/music_gen_front)
+> - **Backend API (Python / Flask):** [music_gen_back](https://github.com/wojt707/music_gen_back)
+> - **ML Model & Training (PyTorch LSTM):** [music_generator](https://github.com/wojt707/music_generator)
+
 # MidiForge — Model Training
 
 Repository with notebooks and scripts used to preprocess data and train the LSTM models used by the backend.
